@@ -1,0 +1,16 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-FileCopyrightText: GenesisOS
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "GenesisPreferenceLib",
+    static_libs: [
+        "androidx.preference_preference",
+        "SettingsLibMainSwitchPreference",
+    ],
+
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"]
+}
